@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skin Care</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Glow & Care</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="skincare.html" class="active">Skin Care</a>
+            <a href="haircare.html">Hair Care</a>
+            <a href="selfcare.html">Self-Care</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <section class="hero">
+        <h2>Skin Care</h2>
+        <p>Take care of ypur skin with simple routines.</p>
+    </section>
+    <section class="services">
+        <h2>Our Tips</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Cleanse</h3>
+                <p>Wash your face gently every day.</p>
+            </div>
+            <div class="card">
+                <h3>Moisturize</h3>
+                <p>Keep your skin soft and hydrated.</p>
+            </div>
+            <div class="card">
+                <h3>Protect</h3>
+                <p>Use sunscreen to protect your skin.</p>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2026 Glow & Care | All Rights Reserved </p>
+    </footer>
+    
+</body>
+</html>
